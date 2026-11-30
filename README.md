@@ -1,12 +1,9 @@
 # Hey, I'm Shruti Mane 👋
 
-### Software Engineer in Dublin, Ireland | Backend Systems · Distributed Systems · AI Engineering
+### Software Engineer | Backend Systems · Distributed Systems · AI Engineering
 
 I build scalable backend systems, full-stack applications, and AI-powered products.
 
-Currently pursuing an **MSc in Computer Science at University College Dublin**, with 3+ years of experience building enterprise software and a growing focus on distributed systems, AI engineering, and developer tools.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shrutimane9/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://shrutimane2409.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/shrutimane2409)
 
