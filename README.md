@@ -1,6 +1,6 @@
-# Hey, I'm Shruti 👋
+# Hey, I'm Shruti Mane 👋
 
-### Software Engineer | Backend Systems · Distributed Systems · AI Engineering
+### Software Engineer in Dublin, Ireland | Backend Systems · Distributed Systems · AI Engineering
 
 I build scalable backend systems, full-stack applications, and AI-powered products.
 
