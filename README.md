@@ -1,139 +1,43 @@
-# Hey, I'm Shruti Mane 👋
+# Shruti Mane
 
-### Software Engineer | Backend Systems · Distributed Systems · AI Engineering
+**Software Engineer | .NET & Backend Systems | Applied AI**
 
-I build scalable backend systems, full-stack applications, and AI-powered products.
+Dublin, Ireland · MSc Computer Science, University College Dublin
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://shrutimane2409.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/shrutimane2409)
+Software engineer with 3+ years of experience across C#/.NET, Angular and full-stack development, including a Senior Analyst role at Capgemini. I build backend systems with reliable data flows, and explore how AI can be integrated into applications with deterministic safeguards and evaluation.
 
----
+[Portfolio](https://shrutimane2409.github.io) · [LinkedIn](https://www.linkedin.com/in/shrutimane9/)
 
-## ⚡ What I Work On
+## Selected engineering projects
 
-| Backend Engineering | AI Engineering | Systems & Infrastructure |
-|:---|:---|:---|
-| REST APIs & microservices | LLM-powered applications | Distributed systems |
-| Database design & optimisation | RAG pipelines & AI agents | Docker & containerisation |
-| Performance & reliability | Tool calling & orchestration | Observability & monitoring |
-| Full-stack development | Evaluation & grounded responses | CI/CD & automation |
+| Project | What it demonstrates |
+| --- | --- |
+| [SettleFlow](https://github.com/shrutimane2409/SettleFlow) | Event-driven payment and fraud-screening prototype: ASP.NET Core, PostgreSQL, transactional outbox, Kafka-compatible Redpanda, idempotency, ledger and reconciliation, integration tests and OpenTelemetry. Uses a simulated payment acquirer. |
+| [Compass](https://github.com/shrutimane2409/compass) · [Live demo](https://compass-tau-three.vercel.app) | Study-abroad decision support for 24 courses across 8 Irish universities. Deterministic eligibility and cost calculations in .NET; Python/LangGraph retrieval and agent tools for source-grounded answers. |
+| [QueryPilot](https://github.com/shrutimane2409/QueryPilot) | Natural-language-to-SQL prototype with ASP.NET Core, PostgreSQL, a deterministic SQL screening gate, read-only transactions, timeouts and unit/integration tests. |
 
----
+## Open-source contributions
 
-## 🛠️ Tech Stack
+Selected **merged** contributions, verified on GitHub:
 
-**Languages**
+| Project | Change |
+| --- | --- |
+| Model Context Protocol C# SDK | [#2050](https://github.com/modelcontextprotocol/csharp-sdk/pull/2050) — Avoid sending a cached protocol version header during initialization |
+| Apache Pulsar | [#27715](https://github.com/apache/pulsar/pull/27715) — Pass configured consumer names through the Python function runtime |
+| OpenTelemetry Python | [#5956](https://github.com/open-telemetry/opentelemetry-python/pull/5956) — Correct the ReadableSpan attributes type hint |
+| OpenTelemetry Python | [#5966](https://github.com/open-telemetry/opentelemetry-python/pull/5966) — Fix sampler intent attributes for dropped spans |
+| OpenTelemetry Python | [#5972](https://github.com/open-telemetry/opentelemetry-python/pull/5972) — Rename the composable probability sampler |
+| Apache Hop | [#9746](https://github.com/apache/hop/pull/9746) — Write charset and delimiter as strings |
+| Apache Maven EJB Plugin | [#262](https://github.com/apache/maven-ejb-plugin/pull/262) — Remove deprecated Maven 3 API usage |
+| Apache Maven Changes Plugin | [#702](https://github.com/apache/maven-changes-plugin/pull/702) — Remove deprecated repository API usage in Jira Unicode test |
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+[Open external pull requests](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Ashrutimane2409+-user%3Ashrutimane2409&type=pullrequests)
 
-**Backend & Frameworks**
+## Technical focus
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+- **Backend:** C#, ASP.NET Core, REST APIs, PostgreSQL, SQL Server, distributed workflows
+- **Applied AI:** Python, FastAPI, RAG, LangGraph, pgvector, tool calling, evaluation
+- **Reliability:** automated tests, Docker, GitHub Actions, Kafka, OpenTelemetry
+- **Frontend:** Angular, React, TypeScript
 
-**Data, AI & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🧭 [Compass](https://github.com/shrutimane2409/compass)
-**AI-Powered Study Abroad Counsellor**
-
-An independent study-abroad platform helping Indian students make informed decisions about postgraduate education in Ireland.
-
-- Deterministic eligibility engine and transparent course recommendations.
-- RAG-powered answers grounded in official university sources.
-- Real-cost comparisons, scholarship matching, and budget simulation.
-- AI agent orchestration with LangGraph and a .NET backend.
-
-`C#` `ASP.NET Core` `Python` `LangGraph` `React` `PostgreSQL` `pgvector`
-
-[Live Demo ↗](https://compass-tau-three.vercel.app) · [Source Code ↗](https://github.com/shrutimane2409/compass)
-
----
-
-### ⚙️ [SettleFlow](https://github.com/shrutimane2409/SettleFlow)
-**Distributed Systems Project**
-
-Exploring backend architecture, service communication, and distributed application design.
-
-`C#` `.NET` `Microservices` `Docker`
-
----
-
-### 🤖 [QueryPilot](https://github.com/shrutimane2409/QueryPilot)
-**Natural Language to SQL Assistant**
-
-An AI-assisted application exploring how natural language can be translated into database queries.
-
-`C#` `.NET` `PostgreSQL` `LLMs`
-
----
-
-### 🧰 [AI Toolkit](https://github.com/shrutimane2409/AI-Toolkit)
-**AI Engineering Experiments**
-
-A collection of experiments exploring practical AI integrations and developer-focused workflows.
-
-`C#` `ASP.NET Core` `React` `TypeScript` `AI`
-
----
-
-## 🌍 Open Source Contributions
-
-I enjoy contributing to real-world open-source projects, learning from established codebases, and collaborating with engineering communities.
-
-| Project | Contribution |
-|:---|:---|
-| Apache Pulsar | [PR #27715](https://github.com/apache/pulsar/pull/27715) |
-| OpenTelemetry Python | [PR #5956](https://github.com/open-telemetry/opentelemetry-python/pull/5956) |
-
----
-
-## 🧠 Currently Exploring
-
-- Building reliable AI agents and tool-using systems.
-- RAG architecture, retrieval quality, and evaluation.
-- Distributed systems and backend performance.
-- AI-assisted software engineering and developer workflows.
-- Production observability, testing, and system reliability.
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shrutimane2409&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrutimane2409&layout=compact&hide_border=true&theme=tokyonight" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shrutimane2409&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in backend engineering, AI engineering, distributed systems, and opportunities to build products that solve meaningful problems.
-
-**Always learning. Always building. Always improving.**
-
-[LinkedIn](https://www.linkedin.com/in/shrutimane9/) · [Portfolio](https://shrutimane2409.github.io) · [GitHub](https://github.com/shrutimane2409)
+Interested in .NET/backend and applied AI engineering opportunities in Ireland.
