@@ -16,6 +16,13 @@ Software engineer with 3+ years of experience across C#/.NET, Angular and full-s
 | [Compass](https://github.com/shrutimane2409/compass) · [Live demo](https://compass-tau-three.vercel.app) | Study-abroad decision support for 24 courses across 8 Irish universities. Deterministic eligibility and cost calculations in .NET; Python/LangGraph retrieval and agent tools for source-grounded answers. |
 | [QueryPilot](https://github.com/shrutimane2409/QueryPilot) | Natural-language-to-SQL prototype with ASP.NET Core, PostgreSQL, a deterministic SQL screening gate, read-only transactions, timeouts and unit/integration tests. |
 
+## Engineering evidence and ongoing study
+
+- **Distributed systems:** [SettleFlow system design review](https://github.com/shrutimane2409/SettleFlow/blob/main/docs/design-review.md) — transaction boundaries, idempotency, recovery and tradeoffs.
+- **Applied ML:** [SettleFlow synthetic fraud experiment](https://github.com/shrutimane2409/SettleFlow/tree/main/ml) — logistic regression vs random forest, held-out metrics, calibration and simulated distribution shift; not a deployed risk model.
+- **RAG evaluation:** [Compass evaluation protocol](https://github.com/shrutimane2409/compass/blob/main/docs/evaluation.md) — source retrieval metrics and paired report comparison; live evaluation results pending.
+- **Interview practice:** [C# and SQL study scaffold](https://github.com/shrutimane2409/CSharp-DSA-Interview-Prep) — AI-assisted worked examples and automated tests, not a record of independently completed problems.
+
 ## Open-source contributions
 
 Selected **merged** contributions, verified on GitHub:
@@ -41,3 +48,4 @@ Selected **merged** contributions, verified on GitHub:
 - **Frontend:** Angular, React, TypeScript
 
 Interested in .NET/backend and applied AI engineering opportunities in Ireland.
+
